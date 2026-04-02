@@ -6,6 +6,6 @@ import { FormPatient } from './form-patient/form-patient';
 export const routes: Routes = [
     {path: '', redirectTo: 'patient', pathMatch:'full'},
     {path: 'patient', component: Patient},
-    {path: 'direction', component: FormPatient},
+    {path: 'form', component: FormPatient},
 
 ];
